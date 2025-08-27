@@ -1,12 +1,24 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
+import dts from 'vite-plugin-dts';
 
 export default defineConfig({
+  plugins: [
+    dts({
+      insertTypesEntry: true, // Ensures types are included in the package
+      outputDir: 'dist', // Output directory for .d.ts files
+    })
+  ],
   build: {
     lib: {
-      entry: resolve(__dirname, 'src/index.js'),
+      entry: resolve(__dirname, 'src/index.ts'), // Updated to TypeScript entry
       name: 'neutron',
       fileName: 'index',
+    },
+    rollupOptions: {
+      output: {
+        exports: 'named' // Ensures only named exports are used
+      }
     }
   },
   root: resolve(__dirname, 'examples'), // Set examples as the root for dev server

@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "author": "lgsus",
   "license": "MIT",
   "description": "A tiny state management library for JavaScript applications.",
@@ -16,6 +17,10 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "typescript": "^5.9.2",
     "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "vite-plugin-dts": "^4.5.4"
   }
 }

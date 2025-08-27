@@ -139,6 +139,50 @@ resetBtn.addEventListener('click', () => {
 - `npm run build`: Build the library for production.
 - `npm run preview`: Preview the production build.
 
+# TypeScript and Vite Configuration
+
+This project uses Vite for building the library and TypeScript for type safety. Below is an explanation of how the setup works:
+
+## Vite Configuration
+
+The `vite.config.js` file is configured to:
+
+- Use `vite-plugin-dts` to generate TypeScript declaration files (`.d.ts`).
+- Set the library entry point to `src/index.ts`.
+- Mark peer dependencies (like `react` or `vue`) as external to avoid bundling them.
+- Output the library in the `dist` folder.
+
+### Key Features
+
+- **TypeScript Support**: Ensures type declarations are generated and included in the package.
+- **Examples as Root**: The `examples` folder is used as the root for the development server.
+- **Automatic Browser Open**: The development server automatically opens in the browser.
+
+## How to Build
+
+To build the library, run:
+
+```bash
+npm run build
+```
+
+This will:
+
+1. Compile TypeScript files and generate `.d.ts` files.
+2. Bundle the library using Vite.
+
+The output will be in the `dist` folder, including both JavaScript and type declaration files.
+
+## How to Use
+
+After building, you can import the library in your project:
+
+```javascript
+import { store, createStore } from 'neutron';
+```
+
+Enjoy type safety and a seamless development experience!
+
 ## License
 
 MIT
