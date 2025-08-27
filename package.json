@@ -1,0 +1,21 @@
+{
+  "name": "neutron",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "author": "lgsus",
+  "license": "MIT",
+  "description": "A tiny state management library for JavaScript applications.",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.2"
+  }
+}
