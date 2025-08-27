@@ -21,8 +21,8 @@ export default defineConfig({
       }
     }
   },
-  root: resolve(__dirname, 'examples'), // Set examples as the root for dev server
   server: {
-    open: true // Automatically open the browser
+    open: true, // Automatically open the browser
+    root: resolve(__dirname, 'examples') // Set examples as the root only for dev server
   }
 });

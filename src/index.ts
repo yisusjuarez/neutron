@@ -17,6 +17,15 @@ export const store = {
     },
 
     /**
+     * Get the value of a state key.
+     * @param key - The key to retrieve.
+     * @returns The value of the state key.
+     */
+    get: (key: string): any => {
+        return store.state[key];
+    },
+
+    /**
      * Updates the value of a state key.
      * @param key - The key to update.
      * @param value - The new value.
